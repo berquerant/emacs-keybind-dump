@@ -26,7 +26,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up mise
-        uses: jdx/mise-action@v5.1.1
+        uses: jdx/mise-action@v5.6.2
       - name: Run lint
         run: mise run lint
 
@@ -45,11 +45,11 @@ jobs:
         with:
           version: "30.1"
       - name: Set up mise
-        uses: jdx/mise-action@v5.1.1
+        uses: jdx/mise-action@v5.6.2
       - name: Run tests (unit and E2E)
         run: mise run test
 
   actions-lock-verify:
     permissions:
       contents: read
-    uses: berquerant/reusable-workflows/.github/workflows/actions-lock-verify.yml@v0.10.1
+    uses: berquerant/reusable-workflows/.github/workflows/actions-lock-verify.yml@v0.12.0
